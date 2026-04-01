@@ -1,0 +1,46 @@
+,Subject,Question,Written Response,Numerical Score
+Design 1,S1,Ease of use,kind of hard to use,3
+Design 1,S1,Ease to learn,easy,6
+Design 1,S1,Perceived accuracy,neutral,4
+Design 1,S1,Consistency,extremely consistent,7
+Design 1,S1,Effort required,kinda low,5
+Design 1,S2,Ease of use,kind of easy to use,5
+Design 1,S2,Ease to learn,easy,6
+Design 1,S2,Perceived accuracy,kind of accurate,5
+Design 1,S2,Consistency,kind of consistent,5
+Design 1,S2,Effort required,extremely low,7
+Design 1,S3,Ease of use,kind of easy to use,5
+Design 1,S3,Ease to learn,easy,6
+Design 1,S3,Perceived accuracy,kind of inaccurate,3
+Design 1,S3,Consistency,kind of consistent,5
+Design 1,S3,Effort required,extremely low,7
+Design 2,S1,Ease of use,easy to use,6
+Design 2,S1,Ease to learn,kind of easy,5
+Design 2,S1,Perceived accuracy,kind of inaccurate,3
+Design 2,S1,Consistency,kind of inconsistent,3
+Design 2,S1,Effort required,low,6
+Design 2,S2,Ease of use,easy to use,6
+Design 2,S2,Ease to learn,kind of easy,5
+Design 2,S2,Perceived accuracy,inaccurate,2
+Design 2,S2,Consistency,inconsistent,2
+Design 2,S2,Effort required,low,6
+Design 2,S3,Ease of use,kind of easy to use,5
+Design 2,S3,Ease to learn,easy,6
+Design 2,S3,Perceived accuracy,kind of inaccurate,3
+Design 2,S3,Consistency,inconsistent,2
+Design 2,S3,Effort required,low,6
+Design 3,S1,Ease of use,easy to use,6
+Design 3,S1,Ease to learn,extremely easy,7
+Design 3,S1,Perceived accuracy,kind of accurate,5
+Design 3,S1,Consistency,kind of inconsistent,3
+Design 3,S1,Effort required,kind of low,5
+Design 3,S2,Ease of use,extremely easy to use,7
+Design 3,S2,Ease to learn,extremely easy,7
+Design 3,S2,Perceived accuracy,accurate,6
+Design 3,S2,Consistency,consistent,6
+Design 3,S2,Effort required,kind of low,5
+Design 3,S3,Ease of use,kind of easy to use,5
+Design 3,S3,Ease to learn,neutral,4
+Design 3,S3,Perceived accuracy,kind of inaccurate,3
+Design 3,S3,Consistency,kind of inconsistent,3
+Design 3,S3,Effort required,extremely low,7
